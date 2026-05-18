@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Nicoll Vanessa Gutiérrez García</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <aside class="sidebar" role="navigation" aria-label="Navegación del sistema">
+            <div class="sidebar-brand">
+                <h2>AdminPanel</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active" aria-current="page">Inicio</a></li>
+                <li><a href="#">Ventas</a></li>
+                <li><a href="#">Inventario</a></li>
+                <li><a href="#">Usuarios</a></li>
+                <li><a href="#">Analítica</a></li>
+            </ul>
+        </aside>
+
+        <header class="header" role="banner">
+            <div class="header-search">
+                <input type="search" placeholder="Buscar en el sistema..." aria-label="Buscar">
+            </div>
+            <div class="header-profile">
+                <span>Nicoll Vanessa Gutiérrez García</span>
+                <div class="profile-avatar" aria-label="Foto de perfil de Nicoll Vanessa"></div>
+            </div>
+        </header>
+
+        <main class="main-content" role="main" aria-label="Contenido principal">
+            
+            <section class="cards-grid" aria-label="Tarjetas de rendimiento">
+                <div class="card" tabindex="0">
+                    <h3>Ventas Totales</h3>
+                    <p class="card-value">$574,000,000</p>
+                    <span class="card-sub">+12% este mes</span>
+                </div>
+                <div class="card" tabindex="0">
+                    <h3>Usuarios Activos</h3>
+                    <p class="card-value">1,240</p>
+                    <span class="card-sub">+5% hoy</span>
+                </div>
+                <div class="card" tabindex="0">
+                    <h3>Eficiencia del Sistema</h3>
+                    <p class="card-value">99.4%</p>
+                    <span class="card-sub">Rendimiento óptimo</span>
+                </div>
+            </section>
+
+            <section class="chart-section" aria-label="Gráfica de analítica">
+                <h3>Rendimiento Semanal</h3>
+                <div class="chart-container">
+                    <div class="bar" style="--height: 40%;" tabindex="0" aria-label="Lunes 40%"><span class="bar-label">Lun</span></div>
+                    <div class="bar" style="--height: 70%;" tabindex="0" aria-label="Martes 70%"><span class="bar-label">Mar</span></div>
+                    <div class="bar" style="--height: 55%;" tabindex="0" aria-label="Miércoles 55%"><span class="bar-label">Mié</span></div>
+                    <div class="bar" style="--height: 90%;" tabindex="0" aria-label="Jueves 90%"><span class="bar-label">Jue</span></div>
+                    <div class="bar" style="--height: 85%;" tabindex="0" aria-label="Viernes 85%"><span class="bar-label">Vie</span></div>
+                </div>
+            </section>
+
+            <section class="table-section" aria-label="Tabla de transacciones">
+                <h3>Últimas Transacciones</h3>
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">ID</th>
+                                <th scope="col">Cliente</th>
+                                <th scope="col">Estado</th>
+                                <th scope="col">Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#1024</td>
+                                <td>Recursos y Gestión S.A.S</td>
+                                <td><span class="status completed">Completado</span></td>
+                                <td>$3,200,000</td>
+                            </tr>
+                            <tr>
+                                <td>#1025</td>
+                                <td>Diseños Web Alfa</td>
+                                <td><span class="status pending">Pendiente</span></td>
+                                <td>$850,000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer" role="contentinfo">
+            <p>&copy; 2026 AdminPanel Dashboard. Diseñado por Nicoll Vanessa Gutiérrez García bajo estándares de accesibilidad.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
